@@ -9,7 +9,7 @@
      --|                 |--      systems  Rust · C/C++ · Zig · OpenGL · ESP32
        '-+-+-+-+-+-+-+-+-'        now      NES & Game Boy emulators in Rust
          | | | | | | | |
-                                  "Do or do not, there is no try."
+                                  
 ```
 
 ### What I do
